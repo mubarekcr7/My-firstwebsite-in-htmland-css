@@ -1,0 +1,328 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url('image/backround3.jfif');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: rgba(0, 0, 0, 0.6);
+  animation: slideDown 1s ease-out;
+}
+
+.logo h2 {
+  color: rgb(221, 130, 11);
+  letter-spacing: 1px;
+  animation: glowText 2s infinite alternate;
+}
+
+/* NAVIGATION */
+.nav-bar {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 20px;
+}
+
+.nav-bar li a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.nav-bar li a:hover {
+  background-color: chocolate;
+  color: black;
+  transform: scale(1.1);
+  text-decoration:underline;
+}
+
+/* SEARCH BOX */
+.search-buttun {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  animation: fadeInUp 1.5s ease;
+}
+
+.text-feild {
+  background-color: transparent;
+  padding: 6px 10px;
+  border: 1px solid chocolate;
+  border-right: none;
+  border-radius: 8px 0 0 8px;
+  color: white;
+}
+
+.search-buttun button {
+  background-color: darkgoldenrod;
+  color: white;
+  border: 1px solid chocolate;
+  border-left: none;
+  border-radius: 0 8px 8px 0;
+  padding: 6px 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.search-buttun button:hover {
+  background-color: chocolate;
+  transform: scale(1.05);
+}
+
+/* SECTION */
+section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 50px;
+  gap: 40px;
+}
+
+.div-1 {
+  animation: fadeInLeft 1.5s ease;
+}
+
+.div-1 h1,
+.div-1 h2,
+.div-1 p {
+  color: white;
+}
+
+.div-1 h1 span {
+  color: chocolate;
+  animation: colorShift 4s infinite alternate;
+}
+
+.butun-join-us {
+  background-color: chocolate;
+  padding: 10px 25px;
+  border-radius: 12px;
+  border: none;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  animation: fadeInUp 2s ease;
+}
+
+.butun-join-us:hover {
+  background-color: darkgoldenrod;
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(255, 165, 0, 0.7);
+}
+
+/* LOGIN CONTAINER */
+.login-container {
+  background-color: rgba(0, 0, 0, 0.8);
+  padding: 30px;
+  border-radius: 10px;
+  color: white;
+  max-width: 350px;
+  margin: auto;
+  animation: fadeInRight 1.5s ease;
+}
+
+.login-2 {
+  background-color: rgb(196, 184, 180);
+  width: 100%;
+  color: rgb(216, 98, 14);
+  font-size: 20px;
+  padding: 10px;
+  border-radius: 12px;
+  border: none;
+  margin-bottom: 15px;
+  transition: transform 0.3s ease;
+}
+
+.login-2:hover {
+  transform: scale(1.05);
+}
+
+.email,
+.password {
+  width: 100%;
+  background-color: transparent;
+  color: white;
+  border: none;
+  border-bottom: 2px solid chocolate;
+  margin-bottom: 15px;
+  padding: 8px;
+  font-size: 15px;
+  transition: border-color 0.3s ease;
+}
+
+.email:focus,
+.password:focus {
+  border-color: darkgoldenrod;
+}
+
+.butun-3 {
+  width: 100%;
+  background-color: chocolate;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.butun-3:hover {
+  background-color: darkgoldenrod;
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(255, 165, 0, 0.6);
+}
+
+.p-1,
+.p-2 {
+  color: white;
+  text-align: center;
+}
+
+.ancor {
+  color: chocolate;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.ancor:hover {
+  color: darkgoldenrod;
+}
+
+/* SOCIAL ICONS */
+.social-container {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 15px;
+  animation: fadeInUp 2s ease;
+}
+
+.social-container a {
+  background-color: white;
+  padding: 0.8rem;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+}
+
+.social-container a:hover {
+  background-color: aqua;
+  transform: scale(1.2) rotate(10deg);
+}
+
+/* KEYFRAME ANIMATIONS */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInLeft {
+  from { opacity: 0; transform: translateX(-40px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes fadeInRight {
+  from { opacity: 0; transform: translateX(40px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slideDown {
+  from { transform: translateY(-60px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes glowText {
+  from { text-shadow: 0 0 5px chocolate; }
+  to { text-shadow: 0 0 20px gold; }
+}
+
+@keyframes colorShift {
+  0% { color: chocolate; }
+  50% { color: gold; }
+  100% { color: chocolate; }
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 992px) {
+  header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .nav-bar {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  section {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .div-1 {
+    text-align: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .nav-bar {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  header {
+    padding: 10px;
+  }
+
+  .text-feild {
+    width: 120px;
+  }
+
+  section {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .login-container {
+    width: 100%;
+  }
+
+  .butun-join-us {
+    width: 100%;
+  }
+
+  .social-container a {
+    width: 40px;
+    height: 40px;
+    padding: 0.5rem;
+  }
+}
+
